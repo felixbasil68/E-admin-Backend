@@ -1,0 +1,98 @@
+{
+  "products": [
+    {
+      "name": "Camera",
+      "description": "this is 44mp camer",
+      "price": 1200,
+      "category": "Electronics",
+      "stock": 35,
+      "rating": 5,
+      "image": "https://images.pexels.com/photos/51383/photo-camera-subject-photographer-51383.jpeg?cs=srgb&dl=pexels-pixabay-51383.jpg&fm=jpg",
+      "id": "a078"
+    },
+    {
+      "id": "c593",
+      "name": "Smart Watch Pro",
+      "description": "40mm Watch",
+      "price": 340,
+      "category": "Electronics",
+      "stock": 23,
+      "image": "https://th.bing.com/th/id/OIP.fMWUWD8zY-hrxUkPWZlLtwHaI_?w=152&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "rating": 3,
+      "sales": 0,
+      "createdAt": "2026-01-08"
+    },
+    {
+      "name": "Smart Watch Pro2",
+      "description": "this a watch2",
+      "price": 340,
+      "category": "Electronics",
+      "stock": 26,
+      "rating": 3,
+      "image": "https://th.bing.com/th/id/OIP.fMWUWD8zY-hrxUkPWZlLtwHaI_?w=152&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "id": "c7ff"
+    }
+  ],
+  "analytics": {
+    "totalProducts": 45,
+    "totalRevenue": 125430.5,
+    "totalOrders": 3250,
+    "lowStock": 8,
+    "monthlySales": [
+      {
+        "month": "Jan",
+        "sales": 12500
+      },
+      {
+        "month": "Feb",
+        "sales": 14200
+      },
+      {
+        "month": "Mar",
+        "sales": 11800
+      },
+      {
+        "month": "Apr",
+        "sales": 16500
+      },
+      {
+        "month": "May",
+        "sales": 18900
+      },
+      {
+        "month": "Jun",
+        "sales": 15600
+      },
+      {
+        "month": "Jul",
+        "sales": 17200
+      },
+      {
+        "month": "Aug",
+        "sales": 19500
+      }
+    ],
+    "topCategories": [
+      {
+        "category": "Electronics",
+        "percentage": 45
+      },
+      {
+        "category": "Clothing",
+        "percentage": 25
+      },
+      {
+        "category": "Home & Kitchen",
+        "percentage": 15
+      },
+      {
+        "category": "Books",
+        "percentage": 10
+      },
+      {
+        "category": "Sports",
+        "percentage": 5
+      }
+    ]
+  }
+}
